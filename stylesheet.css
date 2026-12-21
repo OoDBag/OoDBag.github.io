@@ -124,6 +124,36 @@ section {
   margin-bottom: 46px;
 }
 
+#research-blog article + article {
+  margin-top: 18px;
+}
+
+#research-blog article > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 20px;
+  margin-bottom: 3px;
+}
+
+#research-blog h3 {
+  flex: 1 1 390px;
+  font-size: 1.125rem;
+  line-height: 1.45;
+  margin: 0;
+  text-wrap: balance;
+}
+
+#research-blog time {
+  font-size: 0.9375rem;
+  color: var(--muted);
+}
+
+#research-blog p {
+  margin-bottom: 0;
+  text-wrap: pretty;
+}
+
 .publication-list {
   border-top: 1px solid var(--rule);
 }
